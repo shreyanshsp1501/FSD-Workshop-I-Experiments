@@ -1,0 +1,10 @@
+{
+  "name": "exp03-http",
+  "version": "1.0.0",
+  "author": "Shreyansh Kumar Pandey",
+  "description": "Basic HTTP Server Using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
