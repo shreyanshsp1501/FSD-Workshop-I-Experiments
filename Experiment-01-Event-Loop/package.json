@@ -1,0 +1,10 @@
+{
+  "name": "exp01-events",
+  "version": "1.0.0",
+  "author": "Shreyansh Kumar Pandey",
+  "description": "Node.js Event-Driven Programming and Event Loop",
+  "main": "event-demo.js",
+  "scripts": {
+    "start": "node event-demo.js"
+  }
+}
